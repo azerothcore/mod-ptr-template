@@ -1,3 +1,6 @@
+#include "Bag.h"
+#include "Mail.h"
+#include "ObjectMgr.h"
 #include "ptr_template_loader.h"
 
 using namespace Acore::ChatCommands;
