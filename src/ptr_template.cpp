@@ -1,6 +1,7 @@
 #include "Bag.h"
 #include "Mail.h"
 #include "ObjectMgr.h"
+#include "PlayerMovementMgr.h"
 #include "ptr_template_loader.h"
 #include "WorldConfig.h"
 
@@ -521,12 +522,12 @@ private:
 
             if (mapHordeEntry == HORDE_SIMILAR || player->GetTeamId() == TEAM_ALLIANCE)
             {
-                player->TeleportTo(mapAllianceEntry, XAllianceEntry, YAllianceEntry, ZAllianceEntry, OAllianceEntry);
+                player->GetMovementMgr().TeleportTo(mapAllianceEntry, XAllianceEntry, YAllianceEntry, ZAllianceEntry, OAllianceEntry);
                 LOG_DEBUG("module", "Template character {} has been teleported to alliance position.", player->GetGUID().ToString());
             }
             else
             {
-                player->TeleportTo(mapHordeEntry, XHordeEntry, YHordeEntry, ZHordeEntry, OHordeEntry);
+                player->GetMovementMgr().TeleportTo(mapHordeEntry, XHordeEntry, YHordeEntry, ZHordeEntry, OHordeEntry);
                 LOG_DEBUG("module", "Template character {} has been teleported to horde position.", player->GetGUID().ToString());
             }
             player->UpdatePositionData();
