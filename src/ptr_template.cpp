@@ -1,4 +1,5 @@
 #include "Bag.h"
+#include "DatabaseEnv.h"
 #include "Mail.h"
 #include "ObjectMgr.h"
 #include "PlayerMovementMgr.h"
